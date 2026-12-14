@@ -15,7 +15,7 @@
 ### Currently Building
 
 **[Kestrel](https://github.com/mananlilawala/kestrel-launcher)** · [kestrel-launcher.vercel.app](https://kestrel-launcher.vercel.app)  
-A lightweight Windows game launcher built with **Rust** and **Tauri v2** that sweeps 7 storefronts into one library, tracks playtime & achievements, includes an `Alt+K` in-game overlay, and sits in the tray at ~12 MB RAM.
+A simple and fast Windows game launcher built with **Rust** and **Tauri v2**.
 
 ---
 
@@ -23,8 +23,8 @@ A lightweight Windows game launcher built with **Rust** and **Tauri v2** that sw
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| **[kestrel-launcher](https://github.com/mananlilawala/kestrel-launcher)** | 7-storefront Windows game launcher with Discord RPC & overlay | `Rust` `Tauri v2` `TypeScript` `React` |
-| **SmartFinance** | 100% on-device financial analysis with local OCR & Z-score anomaly detection | `Python` `SQLite` `TypeScript` |
+| **[kestrel-launcher](https://github.com/mananlilawala/kestrel-launcher)** | Simple and fast Windows game launcher | `Rust` `Tauri v2` `TypeScript` `React` |
+| **[SmartFinance](https://github.com/mananlilawala/ai-smart-fin-analys)** | 100% on-device financial analysis with local OCR & Z-score anomaly detection | `Python` `SQLite` `TypeScript` |
 | **[esp32-music-remote](https://github.com/mananlilawala/esp32-music-remote)** | Desktop YouTube Music remote with live lyrics & album art on an ESP32 display | `Python` `ESP32` `ILI9341` |
 
 ---
